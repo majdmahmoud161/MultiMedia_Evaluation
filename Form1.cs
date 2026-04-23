@@ -314,6 +314,7 @@ namespace WinFormsApp2
                 {
                     modifiedImage.ToBitmap().Save(saveFileDialog.FileName);
                     Console.WriteLine("hellow ");
+                    Console.WriteLine("hellow in second Console");
 
                 }
             }
