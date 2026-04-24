@@ -315,7 +315,12 @@ namespace WinFormsApp2
                     modifiedImage.ToBitmap().Save(saveFileDialog.FileName);
                     Console.WriteLine("hellow ");
                     Console.WriteLine("hellow in second Console");
+
                     Console.WriteLine("new commit in branch main");
+
+                    Console.WriteLine("New Branch Test added and we are in branch test");
+
+                     
 
                 }
             }
